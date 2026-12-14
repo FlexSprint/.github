@@ -1,41 +1,23 @@
-# FastFlex
+# FlexSprint Studio
 
-**Practical AI Automation & Digital Solutions for Growing Businesses**
+**AI Automations, Live Data Dashboards & Custom AI Web Systems**
 
-FastFlex is an independent digital solutions initiative exploring useful software, automation workflows, and AI-powered tools for growing businesses and marketing agencies.
+FlexSprint Studio is an engineering-led software and AI automation studio founded by **Penumudi Venkata Sai** — turning repetitive manual workflows, messy spreadsheets, and scattered support docs into tested production systems.
 
-## Focus Areas
+🌐 **Studio Website:** https://flexsprint-agency.onrender.com  
+👤 **Founder Portfolio:** https://venkatasai31-07.github.io
 
-- **Business Automation** — Reducing repetitive tasks and simplifying everyday workflows.
-- **Lead Management** — Capturing, organizing, and tracking incoming business enquiries.
-- **AI-Powered Tools** — Exploring practical AI assistants and knowledge systems.
-- **Data & Reporting** — Turning operational data into useful reports and insights.
+## Core Solutions (Live Systems)
 
-## Featured Project (In Development)
+1. **[LeadPulse AI](https://github.com/fastflexdigital/agency-lead-automation)** — Full-stack Agency CRM with public intake capture, follow-up automation, and Gemini AI reply drafting.
+   - Live App: https://fastflex-leadflow-web-xzxq.onrender.com | API Docs: https://fastflex-leadflow-api-xzxq.onrender.com/docs
+2. **[MetricLens AI](https://github.com/fastflexdigital/metriclens-ai)** — Automated Excel/CSV hygiene (Pandas), SQLite SQL storage, interactive KPI dashboards, and plain-English NL-to-SQL AI Q&A.
+   - Live App: https://metriclens-ai.onrender.com | API Docs: https://metriclens-ai.onrender.com/docs
+3. **[KnowBase AI](https://github.com/fastflexdigital/knowbase-ai)** — Multi-format document & FAQ ingestion (`PDF`, `DOCX`, `TXT`, `MD`) into a source-cited hybrid RAG customer support assistant.
+   - Live App: https://knowbase-ai-rvjn.onrender.com | API Docs: https://knowbase-ai-rvjn.onrender.com/docs
 
-### FastFlex LeadFlow
+## Core Stack
 
-A lead management and follow-up automation platform being built for small marketing and digital agencies.
+`Python` · `FastAPI` · `React` · `TypeScript` · `Tailwind CSS` · `PostgreSQL` · `SQLite` · `Pandas` · `Gemini API` · `RAG` · `Docker` · `Pytest` · `Vitest`
 
-**Planned capabilities:**
-
-- Centralized lead capture
-- Lead validation and duplicate detection
-- Lead status and activity tracking
-- Automated notifications and follow-ups
-- Agency dashboard
-- Optional AI-assisted lead categorization
-
-> **Status:** Planning / pre-MVP. These features are planned and are not yet implemented.
-
-[View the LeadFlow repository](https://github.com/fastflexdigital/agency-lead-automation)
-
-## Technology
-
-Python · FastAPI · React · PostgreSQL · REST APIs · Docker · n8n · GitHub
-
-## About
-
-FastFlex is currently an independent, portfolio-driven project initiative. Its solutions are being built and tested through practical demonstrations.
-
-**Contact:** fastflex.digital@gmail.com
+**Contact:** penumudivenkatasai3107@gmail.com | [LinkedIn](https://www.linkedin.com/in/venkata-sai-penumudi/)
