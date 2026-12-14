@@ -1,11 +1,18 @@
-# FlexSprint Studio
+<p align="center">
+  <img src="https://raw.githubusercontent.com/fastflexdigital/.github/main/assets/flexsprint-studio-logo.png" alt="FlexSprint Studio" width="680" />
+</p>
 
-**AI Automations, Live Data Dashboards & Custom AI Web Systems**
+<h3 align="center">AI Automations, Live Data Dashboards &amp; Custom AI Web Systems</h3>
+
+<p align="center">
+  <a href="https://flexsprint-agency.onrender.com">Studio Website</a> &bull;
+  <a href="https://venkatasai31-07.github.io">Founder Portfolio</a> &bull;
+  <a href="mailto:penumudivenkatasai3107@gmail.com">Contact</a>
+</p>
+
+---
 
 FlexSprint Studio is an engineering-led software and AI automation studio founded by **Penumudi Venkata Sai** — turning repetitive manual workflows, messy spreadsheets, and scattered support docs into tested production systems.
-
-🌐 **Studio Website:** https://flexsprint-agency.onrender.com  
-👤 **Founder Portfolio:** https://venkatasai31-07.github.io
 
 ## Core Solutions (Live Systems)
 
@@ -19,5 +26,3 @@ FlexSprint Studio is an engineering-led software and AI automation studio founde
 ## Core Stack
 
 `Python` · `FastAPI` · `React` · `TypeScript` · `Tailwind CSS` · `PostgreSQL` · `SQLite` · `Pandas` · `Gemini API` · `RAG` · `Docker` · `Pytest` · `Vitest`
-
-**Contact:** penumudivenkatasai3107@gmail.com | [LinkedIn](https://www.linkedin.com/in/venkata-sai-penumudi/)
