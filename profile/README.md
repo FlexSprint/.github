@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/fastflexdigital/.github/main/assets/flexsprint-studio-logo.png" alt="FlexSprint Studio" width="680" />
+  <img src="https://raw.githubusercontent.com/FlexSprint/.github/main/assets/flexsprint-studio-logo.png" alt="FlexSprint Studio" width="680" />
 </p>
 
 <h3 align="center">AI Automations, Live Data Dashboards &amp; Custom AI Web Systems</h3>
@@ -16,11 +16,11 @@ FlexSprint Studio is an engineering-led software and AI automation studio founde
 
 ## Core Solutions (Live Systems)
 
-1. **[LeadPulse AI](https://github.com/fastflexdigital/agency-lead-automation)** — Full-stack Agency CRM with public intake capture, follow-up automation, and Gemini AI reply drafting.
+1. **[LeadPulse AI](https://github.com/FlexSprint/agency-lead-automation)** — Full-stack Agency CRM with public intake capture, follow-up automation, and Gemini AI reply drafting.
    - Live App: https://fastflex-leadflow-web-xzxq.onrender.com | API Docs: https://fastflex-leadflow-api-xzxq.onrender.com/docs
-2. **[MetricLens AI](https://github.com/fastflexdigital/metriclens-ai)** — Automated Excel/CSV hygiene (Pandas), SQLite SQL storage, interactive KPI dashboards, and plain-English NL-to-SQL AI Q&A.
+2. **[MetricLens AI](https://github.com/FlexSprint/metriclens-ai)** — Automated Excel/CSV hygiene (Pandas), SQLite SQL storage, interactive KPI dashboards, and plain-English NL-to-SQL AI Q&A.
    - Live App: https://metriclens-ai.onrender.com | API Docs: https://metriclens-ai.onrender.com/docs
-3. **[KnowBase AI](https://github.com/fastflexdigital/knowbase-ai)** — Multi-format document & FAQ ingestion (`PDF`, `DOCX`, `TXT`, `MD`) into a source-cited hybrid RAG customer support assistant.
+3. **[KnowBase AI](https://github.com/FlexSprint/knowbase-ai)** — Multi-format document & FAQ ingestion (`PDF`, `DOCX`, `TXT`, `MD`) into a source-cited hybrid RAG customer support assistant.
    - Live App: https://knowbase-ai-rvjn.onrender.com | API Docs: https://knowbase-ai-rvjn.onrender.com/docs
 
 ## Core Stack
